@@ -40,6 +40,13 @@ If an image contains a long testimonial that is critical to the content, it's be
 
   - **Example**: A string of emojis like 🐶🌟🎉 might be read aloud as “dog face, glowing star, party” (Source: [Tiny Blog - Emojis and Accessibility](https://www.tiny.cloud/blog/emojis-and-accessibility/))
 
+## Should we use special characters? 
+In most cases, special characters should be avoided in accessible content unless they are essential to the message. Here’s why:
+
+- **Screen Reader Compatibility:** Special characters can be misinterpreted or skipped by screen readers, making the content harder to understand.
+- **Clarity:** Using plain English with standard punctuation is quicker and easier for users to process.
+- **Broad Accessibility:** Avoiding Unicode characters ensures your content is accessible to the widest possible audience. (Source: [How special characters and symbols affect screen reader accessibility](https://business.scope.org.uk/accessibility-screen-readers-special-characters-and-unicode-symbols/)
+
 ## Tips for Good Alt-Text
 
 - **Be Descriptive**: Accurately describe the content or function of the image. For example, instead of saying "image of a dog," say "a golden retriever running in a park."
