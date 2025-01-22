@@ -45,7 +45,7 @@ In most cases, special characters should be avoided in accessible content unless
 
 - **Screen Reader Compatibility:** Special characters can be misinterpreted or skipped by screen readers, making the content harder to understand.
 - **Clarity:** Using plain English with standard punctuation is quicker and easier for users to process.
-- **Broad Accessibility:** Avoiding Unicode characters ensures your content is accessible to the widest possible audience. (Source: [How special characters and symbols affect screen reader accessibility](https://business.scope.org.uk/accessibility-screen-readers-special-characters-and-unicode-symbols/)
+- **Broad Accessibility:** Avoiding Unicode characters ensures your content is accessible to the widest possible audience. (Source: [How special characters and symbols affect screen reader accessibility](https://business.scope.org.uk/accessibility-screen-readers-special-characters-and-unicode-symbols/))
 
 ## Tips for Good Alt-Text
 
