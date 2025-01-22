@@ -44,7 +44,7 @@ If an image contains a long testimonial that is critical to the content, it's be
 - **Screen Readers**: Screen readers interpret emojis based on their Unicode descriptions. These descriptions vary across platforms, which can lead to confusion. For instance, an emoji that looks joyful on one platform might seem solemn on another.
 - **Distraction**: When multiple emojis are used together, screen readers announce each emoji's description individually. This can overwhelm and distract users.
 
-  - **Example**: A string of emojis like 🐶🌟🎉 might be read aloud as “dog face, glowing star, party popper” (Source: [Tiny Blog - Emojis and Accessibility](https://www.tiny.cloud/blog/emojis-and-accessibility/))
+  - **Example**: A string of emojis like 🐶🌟🎉 might be read aloud as “dog face, glowing star, party” (Source: [Tiny Blog - Emojis and Accessibility](https://www.tiny.cloud/blog/emojis-and-accessibility/))
 
 ## Tips for Good Alt-Text
 
