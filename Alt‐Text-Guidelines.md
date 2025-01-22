@@ -1,0 +1,1 @@
+A wiki-page for alt-text guidelines
