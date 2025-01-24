@@ -47,7 +47,7 @@ In most cases, special characters should be avoided unless they are essential to
 
 - **Avoid Redundancy**: Do not repeat information already provided in nearby text. For instance, if the surrounding text says "Contact Us," there's no need to describe a phone icon as "phone icon for contacting us." (Source: [Image Alt Text: What It Is, How to Write It, and Why It Matters to SEO](https://blog.hubspot.com/marketing/image-alt-text))
 
-### Examples for Writing Alt Text on Techtonica's Site
+### Examples for Writing Alt-Text on Techtonica's Site
 
 - **Example 1**: Techtonica's Logo 
 ```html
