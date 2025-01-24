@@ -55,7 +55,7 @@ In most cases, special characters should be avoided unless they are essential to
 ```
 - **Example 2**: A long testimonial on the site
 ```html
-<img alt="Testimonial on LinkedIn from Abbie, a 2024 Techtonica Grad: 'Thank you, Techtonica, for kicking off this chapter of my tech journey!'">
+<img alt="Testimonial on LinkedIn from Abbie, a 2024 Techtonica Grad: 'Thank you, Techtonica, for kicking off this chapter of my tech journey!'Click on the image to see the full testimony.">
 ```
 - **Example 3**: A photo
 ```html
