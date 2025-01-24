@@ -22,12 +22,6 @@ breaks.">
 
 - Screen-reading tools typically stop reading alt-text at around 125 characters. Long alt text can be cut off awkwardly, preventing users from receiving the complete description. To ensure full readability, it's recommended to keep your alt text fewer than 125 characters.
 
-## What if the Text is Extensive?
-If an image contains a long testimonial that is critical to the content, it's best to provide a more general alt-text and link to the full testimonial in the surrounding content. This ensures accessibility without overwhelming screen readers.
-
-```html
-<img alt="Techtonica testimonial from Bad Bunny: 'I love Techtonica!' See the full testimonial by clicking on the image.">
-```
 ## Should we include emojis?
 - **In short, no!** While emojis can add personality and context to content, they pose challenges to accessibility and inclusivity.
 
