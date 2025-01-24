@@ -1,6 +1,3 @@
-
-# How to Add and Optimize Testimonial Images
-
 This guide walks you through the process of adding, optimizing, and storing testimonial images for the repository. By following these steps, you'll ensure that images are optimized for web performance and properly organized.
 
 ## Image Optimization and Formatting Process
