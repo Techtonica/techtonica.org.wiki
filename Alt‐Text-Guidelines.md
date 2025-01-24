@@ -1,5 +1,3 @@
-# Accessibility Guidelines
-
 At Techtonica, we strive to meet the accessibility needs of all users. Below are guidelines for properly using alt-text on our site. As defined by Susan Robertson, the alt attribute is meant to provide "alternate text" descriptions of images to ensure that people do not miss out on information conveyed by graphics. (Source: [Using alt text properly](https://www.a11yproject.com/posts/alt-text/))
 
 ## Can Alt-Text Have Line Breaks?
@@ -65,7 +63,7 @@ In most cases, special characters should be avoided unless they are essential to
 ```html
 <img alt="Testimonial on LinkedIn from Abbie, a 2024 Techtonica Grad: 'Thank you, Techtonica, for kicking off this chapter of my tech journey!'">
 ```
-- **Example 3**: A photo: 
+- **Example 3**: A photo
 ```html
 <img alt="A street in San Francisco's Tenderloin neighborhood, with buildings lining the sidewalk, cars driving by, and people walking.">
 ```
