@@ -1,9 +1,10 @@
 This guide walks you through the process of adding, optimizing, and storing testimonial images for the repository. By following these steps, you'll ensure that images are optimized for web performance and properly organized.
 
 ## Image Optimization and Formatting Process
+![How-to-guide](https://github.com/user-attachments/assets/f7cc77d4-bbcc-4bf9-b345-c3a8b3b256e5)
 
 ### Step 1: Add the Image to Canva
-![How to Guide](https://github.com/user-attachments/assets/47befd49-6db9-498c-9a1f-8361b0107237)
+
 1. **Log in to Canva** and access the pre-existing template [here.]( https://www.canva.com/design/DAGZwiT_YTg/aAr8LvF4g4Q_KyfDoJZjlg/edit )
 2. **Upload the image** you wish to use in the template.
 3. **Crop the image** if necessary to fit text into the template.
