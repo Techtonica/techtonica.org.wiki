@@ -18,9 +18,9 @@ breaks.">
 * "Graphic, Having no line breaks in HTML code of alt attributes produces better UX, graphic, than, graphic, having, graphic, line, graphic, breaks."
 
 ## How Long Should Alt-Text Be?
-#### Keep Your Alt Text Fewer Than 125 Characters
+#### Keep Your Alt-Text Fewer Than 125 Characters
 
-- Screen-reading tools typically stop reading alt-text at around 125 characters. Long alt text can be cut off awkwardly, preventing users from receiving the complete description. To ensure full readability, it's recommended to keep your alt text fewer than 125 characters.
+- Screen-reading tools typically stop reading alt-text at around 125 characters. Long alt text can be cut off awkwardly, preventing users from receiving the complete description. To ensure full readability, it's recommended to keep your alt-text fewer than 125 characters.
 
 ## Should we include emojis?
 - **In short, no!** While emojis can add personality and context to content, they pose challenges to accessibility and inclusivity.
