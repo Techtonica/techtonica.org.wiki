@@ -1,7 +1,8 @@
-## Git Workflow Table of Contents
+## Git Workflow Table of Contents  
 
-- [Git Workflow Documentation](Git-Workflow-Documentation) 
+- [Git Workflow Documentation](Git-Workflow-Documentation)  
 - [Best Practices for Creating a GitHub Issue](Best-Practices-for-Creating-a-GitHub-Issue)  
-- [Git Branching Strategy and Best Practices](Git-Branching-Strategy-and-Best-Practices) 
-- [Guide to Creating Feature Branches, Pull Requests, and Releases](https://github.com/Techtonica/techtonica.org/wiki/Guide-to-Creating-Feature-Branches,-Pull-Requests,-and-Releases)
-
+- [Git Branching Strategy and Best Practices](Git-Branching-Strategy-and-Best-Practices)  
+- [Pull Request Template](Pull-Request-Template)  
+- [Guide to Creating Feature Branches, Pull Requests, and Releases](https://github.com/Techtonica/techtonica.org/wiki/Guide-to-Creating-Feature-Branches,-Pull-Requests,-and-Releases)  
+- [Best Practices for Updating Feature Branches with Merging and Rebasing](Best-Practices-for-Updating-Feature-Branches-with-Merging-and-Rebasing)  
