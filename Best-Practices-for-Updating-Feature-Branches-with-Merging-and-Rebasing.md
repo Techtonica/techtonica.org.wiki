@@ -9,7 +9,7 @@ If you need to rebase or merge with the upstream branch, you'll need to choose b
 
 - **Merging** If you are working on a feature branch and need to incorporate the latest changes from `main` or `develop`, merging is often easier. Just be aware that the commits will be in an unexpected order.
 
-### Rebase Process:
+### Rebase Process
 1. Commit any changes in your feature branch.
 2. Checkout the branch to rebase from (usually `develop`).
    ```sh
@@ -22,7 +22,7 @@ If you need to rebase or merge with the upstream branch, you'll need to choose b
    git rebase origin/develop
    git push origin <feature-branch-name> --force
    ```
-### Merge Process:
+### Merge Process
 1. Checkout `develop` and pull the latest changes.
    ```sh
    git checkout develop
