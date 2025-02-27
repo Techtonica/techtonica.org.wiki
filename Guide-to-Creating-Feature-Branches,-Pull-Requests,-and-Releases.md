@@ -19,7 +19,7 @@ git push origin {issue-number}-{short-description}
 3. Name the branch following the naming convention to be created from `develop`.
 
 ## Creating a Pull Request to Merge a Feature Branch into develop
-**Note: **It’s a good idea to rebase your feature branch before making a PR if you do not have the latest changes from develop in your branch. See [rebasing](https://docs.google.com/document/d/1qm-FcPMKgOpKXxT06KyDQ0eHZCMwsXq16OyvrCkkWrQ/edit?tab=t.0#heading=h.nvszwtymokei) instructions.
+
 1. Go to GitHub and navigate to the “Pull Requests” tab of the repository.
 2. Click "New Pull Request".
 3. Select `develop` as the base branch and your feature branch as the compare branch.
