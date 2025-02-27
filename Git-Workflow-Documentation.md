@@ -1,6 +1,6 @@
 ## Overview
 
-- This document outlines the branching strategy for our development workflow using Git. Following this strategy ensures smooth collaboration and a structured release process.
+This document outlines the branching strategy for our development workflow using Git. Following this strategy ensures smooth collaboration and a structured release process.
 
 ## Git Flow Process
 
@@ -18,12 +18,15 @@
    - If develop has any infra changes or changes to the files you're altering, ensure the branch stays up to date by pulling the latest changes from develop (see “Keeping your feature branch up to date”).
    - Run tests and verify functionality before creating a PR.
 
-**4. Create a Pull Request (PR) to Merge Feature Branch into develop**
+**4. Create a Pull Request (PR) to Merge Feature Branch into develop** 
    - Once work is completed and tested, create a PR to merge the feature branch into **develop**.
    - If your PR is not ready to be reviewed, please mark it as a “draft”.
    - Use the PR template to document changes and ensure all acceptance criteria are met.
    - Request reviews from at least two team members, including at least one member of the core website team.
    - Address feedback and make necessary changes.
+
+
+You can find the Pull Request Template [Here](https://github.com/Techtonica/techtonica.org/wiki/Pull-Request-Template)
 
 **5. Merge Feature Branch into develop**
    - After approval from all reviewers, merge the feature branch into **develop**.
