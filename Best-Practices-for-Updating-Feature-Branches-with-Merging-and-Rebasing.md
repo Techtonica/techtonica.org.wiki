@@ -5,9 +5,9 @@ Many teams require that everything be up-to-date with the main branch before mer
 
 If you need to rebase or merge with the upstream branch, you'll need to choose between *rebasing* or *merging*. To avoid complications, make merging your default option.
 
-- **Rebase:** If you have only a few commits (or none) and haven’t pushed your branch to GitHub yet, rebasing will work well. You'll pull the latest version of the main branch and replay your changes on top of it. Be mindful of potential conflicts—consider using an "interactive rebase" to address these.
+- **Rebase** If you have only a few commits (or none) and haven’t pushed your branch to GitHub yet, rebasing will work well. You'll pull the latest version of the main branch and replay your changes on top of it. Be mindful of potential conflicts—consider using an "interactive rebase" to address these.
 
-- **Merging:** If you are working on a feature branch and need to incorporate the latest changes from `main` or `develop`, merging is often easier. Just be aware that the commits will be in an unexpected order.
+- **Merging** If you are working on a feature branch and need to incorporate the latest changes from `main` or `develop`, merging is often easier. Just be aware that the commits will be in an unexpected order.
 
 ### Rebase Process:
 1. Commit any changes in your feature branch.
