@@ -26,7 +26,10 @@ After installing Sass, compile your `.scss` files to .css using the following co
 ### Watch for Changes
 To automatically compile and update the CSS whenever you modify the `.scss` files, use the `--watch` flag:
 
-`sass --watch static/sass/style.scss static/css/style.css`
+```sh
+sass static/sass/style.scss static/css/style.css
+sass --watch static/sass/style.scss static/css/style.css
+```
 
 By running the `--watch` command, any changes you make to the `.scss` files will be instantly compiled into the `.css` files, saving you time and ensuring that your styles are always up to date.
 
