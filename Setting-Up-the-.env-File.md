@@ -2,9 +2,13 @@
 
 This project requires a `.env` file to securely manage sensitive credentials, API keys, database settings, and dynamic dates. This file is **not committed to Git** and must be created manually by each developer.
 
-`touch .env`
 
-Copy/Paste the below content to blank `.env` file
+## 📁 Steps to Set It Up
+
+1. In the root of the project directory, create a new file called `.env`.
+2. Copy the structure below into your `.env` file.
+3. Replace all placeholder values (`string`, `url`, or date formats like `%m/%d/%Y`) with your actual configuration values.
+
 These are the bare minimum variables needed to run the website.
 To access the comprehensive credentials, please contact Techtonica staff through Slack #website channel
 
@@ -14,13 +18,6 @@ APP_OPEN_DATE='03/10/25 12:00:00'
 APP_EXTENDED='true'
 
 ```
-
-
-## 📁 Steps to Set It Up
-
-1. In the root of the project directory, create a new file called `.env`.
-2. Copy the structure below into your `.env` file.
-3. Replace all placeholder values (`string`, `url`, or date formats like `%m/%d/%Y`) with your actual configuration values.
 
 
 
