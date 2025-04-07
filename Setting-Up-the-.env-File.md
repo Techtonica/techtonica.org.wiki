@@ -28,7 +28,7 @@ SQUARE_APPLICATION_ID=string
 SQUARE_ACCESS_TOKEN=string
 SQUARE_LOCATION_ID=string
 
-# Slack Webhook URL for error reporting or notifications
+# Slack Webhook URL for posting the job listing into Slack
 SLACK_WEBHOOK=url string
 
 # Public-facing URL for the payment form
