@@ -14,11 +14,11 @@ This project requires a `.env` file to securely manage sensitive credentials, AP
 
 ## 🔐 Required Environment Variables
 
-### 🌍 Environment Setting
+### 🌍 Environment Setting - Your environment, either "local", "prod", "staging", or "testing"
+
 ```env
 ENVIRONMENT=local
 ```
-
 
 
 ### 🔗 Third-Party API Credentials
@@ -34,8 +34,6 @@ SLACK_WEBHOOK=url string
 # Public-facing URL for the payment form
 PAYMENT_FORM_URL=url string
 ```
-
-
 
 ### 🛢️ Database Configuration
 ```env
