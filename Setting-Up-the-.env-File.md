@@ -2,6 +2,18 @@
 
 This project requires a `.env` file to securely manage sensitive credentials, API keys, database settings, and dynamic dates. This file is **not committed to Git** and must be created manually by each developer.
 
+`touch .env`
+
+Copy/Paste the below content to blank `.env` file
+These are the bare minimum variables needed to run the website.
+To access the comprehensive credentials, please contact Techtonica staff through Slack #website channel
+
+```env
+
+APP_OPEN_DATE='03/10/25 12:00:00'
+APP_EXTENDED='true'
+
+```
 
 
 ## 📁 Steps to Set It Up
@@ -23,10 +35,13 @@ ENVIRONMENT=local
 
 ### 🔗 Third-Party API Credentials
 ```env
-# Required for integrating with Square APIs
+# Required for integrating with Square APIs. If Square values are missing, payment feature will not render on the job posting page.
 SQUARE_APPLICATION_ID=string
 SQUARE_ACCESS_TOKEN=string
 SQUARE_LOCATION_ID=string
+
+# Required to populate and display Techtonica events from Eventbrite. If Evenbrite credential is missing, Events will not display.
+EVENTBRITE_OAUTH_TOKEN=string
 
 # Slack Webhook URL for posting the job listing into Slack
 SLACK_WEBHOOK=url string
@@ -47,7 +62,7 @@ DB_NAME=string
 
 ### 📆 Application Timeline Variables
 
-These dates are used to control application logic. If a value is left as a format string (like `%m/%d/%Y`), the system will auto-calculate it as programmed in `dates.py`.
+These dates are used to control application logic. If a value is left as a format string (like `%m/%d/%Y`), the system will auto-calculate it as programmed in `dates.py`. However, if the values specifically for `APP_OPEN_DATE` & `APP_EXTENDED` missing, content related to the Techtonica Software-engineer-in-training program application will not render and default text will be displayed. Also, on the mentor page, the mentorship timeline table will not render at all.
 
 > 🗓 **Expected Date Formats:**
 > - Some dates require a full timestamp: `MM/DD/YY HH:MM:SS` (e.g., `09/10/24 12:00:00`)
