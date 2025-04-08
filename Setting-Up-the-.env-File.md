@@ -9,8 +9,7 @@ This project requires a `.env` file to securely manage sensitive credentials, AP
 2. Copy the structure below into your `.env` file.
 3. Replace all placeholder values (`string`, `url`, or date formats like `%m/%d/%Y`) with your actual configuration values.
 
-These are the bare minimum variables needed to run the website.
-To access the comprehensive credentials, please contact Techtonica staff through Slack #website channel
+Here is a sample .env to get you up and running, but note that the job posting feature, Eventbrite events and database will not work. 
 
 ```env
 
@@ -19,9 +18,14 @@ APP_EXTENDED='true'
 
 ```
 
+For the job posting feature to run the following credentials are necessary:
+```
+ENVIRONMENT, SQUARE_APPLICATION_ID,  SQUARE_ACCESS_TOKEN, SQUARE_LOCATION_ID, SLACK_WEBHOOK, & PAYMENT_FORM_URL
+```
+To access the comprehensive credentials, please contact Techtonica staff through Slack #website channel
 
 
-## 🔐 Required Environment Variables
+## 🔐 Environment Variables
 
 ### 🌍 Environment Setting - Your environment, either "local", "prod", "staging", or "testing"
 
