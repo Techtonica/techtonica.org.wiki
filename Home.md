@@ -1,4 +1,4 @@
-Welcome to the techtonica.org wiki! This wiki includes links to various wiki pages. 
+Welcome to the techtonica.org wiki! This wiki includes various pages about how to contribute to and maintain this repository.
 
 ## Links to Styling Guides
 - [Alt‐Text Guidelines](https://github.com/Techtonica/techtonica.org/wiki/Alt%E2%80%90Text-Guidelines)
