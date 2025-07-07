@@ -96,6 +96,6 @@ JOB_SEARCH_END="%m/%d/%Y"
 ## ✅ Notes
 
 - This file is ignored by Git by default (`.gitignore`).
-- Reach out to Daaimah or Michelle if you're unsure about any values.
+- Reach out to [Techtonica Website Owners](https://github.com/orgs/Techtonica/teams/website-owners) if you're unsure about any values.
 
 
