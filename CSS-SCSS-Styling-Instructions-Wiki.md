@@ -28,7 +28,7 @@ sass static/sass/<file-name>.scss static/css/<file-name>.css
 To automatically compile and update the CSS whenever you modify the `.scss` files, use the `--watch` flag:
 
 ```sh
-sass --watch static/sass/style.scss:static/css/style.css
+sass --watch static/sass/<file-name>.scss:static/css/<file-name>.css
 ```
 
 By running the `--watch` command, any changes you make to the `.scss` files will be instantly compiled into the `.css` files, saving you time and ensuring that your styles are always up to date.
