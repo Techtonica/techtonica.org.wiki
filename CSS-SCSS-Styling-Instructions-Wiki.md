@@ -20,7 +20,7 @@ Windows: `choco install sass`
 After installing Sass, compile your `.scss` files to .css using the following command:
 
 ```sh
-sass static/sass/style.scss static/css/style.css
+sass static/sass/<file-name>.scss static/css/<file-name>.css
 ```
 ***
 
