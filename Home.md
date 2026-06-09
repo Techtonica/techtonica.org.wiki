@@ -4,6 +4,7 @@ Welcome to the techtonica.org wiki! This wiki includes various pages about how t
 - [Alt‐Text Guidelines](https://github.com/Techtonica/techtonica.org/wiki/Alt%E2%80%90Text-Guidelines)
 - [How to Add and Optimize Testimonial Images](https://github.com/Techtonica/techtonica.org/wiki/How-to-Add-and-Optimize-Testimonial-Images)
 - [CSS/SCSS Styling Instructions](https://github.com/Techtonica/techtonica.org/wiki/CSS-SCSS-Styling-Instructions-Wiki)
+- [Application Form Style Guidelines]
 
 🎟️ Open issue to [Expand the Style Guide Documentation](https://github.com/Techtonica/techtonica.org/issues/505#top), take a look!
 
