@@ -7,7 +7,20 @@ The relevant page for this feature is on page 09 Admin Dashboard - UI Elements
 
 ## UI Elements
 
-### Cards
+### Admin Box Cards
+
+Cards are named Admin Box with `class="admin-box"` containing the below style
+found in [‎static/sass/style.scss](https://github.com/Techtonica/techtonica.org/pull/729/changes#diff-3d47a0c9f91317f722c747f482164232eb864adcbdd0070bd99bae763f560ac4)
+```css
+.admin-box {
+  flex-grow: 2;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 3px 5px 1px #ccc;
+  margin: 1em;
+  padding: 0.5em 1em;
+}
+```
 
 ### Status Label Colors
 
@@ -27,3 +40,4 @@ The relevant page for this feature is on page 09 Admin Dashboard - UI Elements
 
 ### Icons
 
+Various icons currently are directly written in the markup as svg/xml code. The SVG icons themselves can be downloaded from the canva [Techtonica UI doc](https://www.canva.com/design/DAGdmRt2cdE/T7nD1x0sJ0mh3EP4ZyvUjA/edit) page 09
