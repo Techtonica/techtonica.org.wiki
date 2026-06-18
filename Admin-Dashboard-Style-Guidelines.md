@@ -1,4 +1,4 @@
-# Admin Dashboard Style Guidelines
+# Admin Dashboard Guidelines
 This guide documents the UI, content, and formatting conventions for Techtonica’s Admin dashboard page, found in [`/admin/dashboard`](https://testing.techtonica.org/admin/dashboard).
 
 Use this guide when building or updating the Admin Dashboard, or when adding new dashboards on the Techtonica website.
