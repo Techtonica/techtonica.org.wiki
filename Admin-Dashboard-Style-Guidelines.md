@@ -40,4 +40,4 @@ found in [‎static/sass/style.scss](https://github.com/Techtonica/techtonica.or
 
 ### Icons
 
-Various icons currently are directly written in the markup as svg/xml code. The SVG icons themselves can be downloaded from the canva [Techtonica UI doc](https://www.canva.com/design/DAGdmRt2cdE/T7nD1x0sJ0mh3EP4ZyvUjA/edit) page 09
+Various icons currently are directly written in the markup as svg/xml code. The SVG icons themselves can be downloaded from the canva [Techtonica UI doc](https://www.canva.com/design/DAGdmRt2cdE/T7nD1x0sJ0mh3EP4ZyvUjA/edit) Uploads button and viewable on page 09
