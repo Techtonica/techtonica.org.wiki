@@ -9,7 +9,7 @@ The relevant page for this feature is on page 09 Admin Dashboard - UI Elements
 
 ### Admin Box Cards
 
-Cards are named Admin Box with `class="admin-box"` containing the below style
+Cards in the Admin Dashboard are known as Admin Box with `class="admin-box"` and contain the below style
 found in [‎static/sass/style.scss](https://github.com/Techtonica/techtonica.org/pull/729/changes#diff-3d47a0c9f91317f722c747f482164232eb864adcbdd0070bd99bae763f560ac4)
 ```css
 .admin-box {
@@ -25,17 +25,35 @@ found in [‎static/sass/style.scss](https://github.com/Techtonica/techtonica.or
 ### Status Label Colors
 
 - Submitted
-  - `#003a6c`
-  - `#9be1ff`
 ```css
 #submitted-text {
-  color: #003a6c;
-  background-color: #9be1ff;
+  color: rgb(0, 58, 108);
+  background-color: rgb(155, 225, 255);
 }
 ```
 - In Review
+```css
+#review-text,
+#applicant-action {
+  color: rgb(204, 150, 0);
+  background-color: rgb(252, 237, 140);
+}
+```
 - Accepted
+```css
+#accepted-text {
+  color: rgb(0, 98, 24);
+  background-color: rgb(155, 255, 180);
+}
+```
 - Rejected
+```css
+#rejected-text,
+#admin-action {
+  color: rgb(138, 0, 25);
+  background-color: rgb(252, 202, 211);
+}
+```
 
 
 ### Icons
