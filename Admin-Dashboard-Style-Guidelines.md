@@ -41,14 +41,14 @@ There are two kinds of Admin Boxes so far:
 
 Colors are used in both the progress bar and status labels to quickly indicate the following 4 statuses:
 
-- Submitted
+- Submitted (blue)
 ```css
 #submitted-text {
   color: rgb(0, 58, 108);
   background-color: rgb(155, 225, 255);
 }
 ```
-- In Review
+- In Review (yellow)
 ```css
 #review-text,
 #applicant-action {
@@ -56,14 +56,14 @@ Colors are used in both the progress bar and status labels to quickly indicate t
   background-color: rgb(252, 237, 140);
 }
 ```
-- Accepted
+- Accepted (green)
 ```css
 #accepted-text {
   color: rgb(0, 98, 24);
   background-color: rgb(155, 255, 180);
 }
 ```
-- Rejected
+- Rejected (pink/red)
 ```css
 #rejected-text,
 #admin-action {
