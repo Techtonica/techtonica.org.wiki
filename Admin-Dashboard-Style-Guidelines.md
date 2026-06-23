@@ -58,4 +58,4 @@ found in [‎static/sass/style.scss](https://github.com/Techtonica/techtonica.or
 
 ### Icons
 
-Various icons currently are directly written in the markup as svg/xml code. The SVG icons themselves can be downloaded from the canva [Techtonica UI doc](https://www.canva.com/design/DAGdmRt2cdE/T7nD1x0sJ0mh3EP4ZyvUjA/edit) Uploads button and viewable on page 09
+There are currently 7 iconsdirectly written in the markup as svg/xml code, 6 of which are currently used. The SVG icons themselves can be downloaded from the canva [Techtonica UI doc](https://www.canva.com/design/DAGdmRt2cdE/T7nD1x0sJ0mh3EP4ZyvUjA/edit) Uploads button and viewable on page 09 or from the newer canva [Techtonica](https://www.canva.com/design/DAGdcdkN9Do/kNVR3c_-YJo5xgnwXO1ZOg/edit) on page 10
